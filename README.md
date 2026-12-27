@@ -46,9 +46,6 @@ Connect LCD power, ground, and contrast according to the display module requirem
 
 The current program shows **FOOD IS GOOD** when all three readings are at or below the configured limits: 37 °C, 85% humidity, and a raw gas ADC reading of 30000. If any limit is exceeded, it shows **FOOD IS BAD** and sounds the buzzer. These are editable demonstration thresholds, not validated food safety limits. Sensor readings depend on the sensor model, calibration, placement, and food type.
 
-## Limitations
-
-This is an educational prototype. It does not identify food type, estimate remaining shelf life, or determine whether food is safe to eat. A raw gas sensor reading is not a calibrated measurement of spoilage, and temperature and humidity alone cannot establish food safety. Do not use this project to make food safety decisions.
 
 ## Project files
 
